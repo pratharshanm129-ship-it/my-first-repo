@@ -1,0 +1,17 @@
+# My First GitHub Repository
+
+Hello! 👋  
+I am a student learning GitHub.
+
+## About Me
+- Name: Pratharshan M
+- Department: B.Tech. IT
+- Year: 1st Year
+
+## What I Learned
+- Basics of Git and GitHub
+- How to create a repository
+- How to upload files
+
+## Thank You
+This is my first project on GitHub!
